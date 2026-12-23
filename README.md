@@ -1,12 +1,6 @@
 <h1 align="center">Hey 🧍, I'm adam</h1>
 <p align="center"> <img src="https://lanyard.cnrad.dev/api/542483477640249354?bg=transparent&idleMessage=Touching%20Grass" alt="ihyajb" /> </p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ihyajb&label=Profile%20views&color=0e75b6&style=flat" alt="ihyajb" /> </p>
-
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ihyajb" alt="ihyajb" /></a> </p> -->
-<p align="left"> <a href="https://twitch.tv/allergies" target="blank"><img src="https://img.shields.io/twitch/status/allergies?style=for-the-badge&logo=twitch" alt="ihyajb" /></a> </p>
-<p align="left"> <a href="https://twitter.com/ihyajb" target="blank"><img src="https://img.shields.io/twitter/follow/ihyajb?style=for-the-badge&logo=x" alt="ihyajb" /></a> </p>
-
 - 🚬 I’m currently working on [Projavo](https://projavo.com), [EscapeRP](https://escaperp.com), [MoxiBot](https://moxibot.xyz) and more I probably forgot about
 
 - 👾 I’m also working on an Unreal Engine game
@@ -35,4 +29,6 @@
 
 <p>&nbsp;<img align="center" src="https://github-stats-extended.vercel.app/api?username=ihyajb&show_icons=true&locale=en&theme=dark_github" alt="ihyajb" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ihyajb&theme=github-dark-blue" alt="ihyajb" /></p>
+---
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=ihyajb&label=Profile%20views&color=0e75b6&style=flat" alt="ihyajb" /> </p>
