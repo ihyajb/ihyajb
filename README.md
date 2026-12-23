@@ -1,5 +1,5 @@
 <h1 align="center">Hey 🧍, I'm adam</h1>
-<h3 align="center">A guy from NY</h3>
+<p align="center"> <img src="https://lanyard.cnrad.dev/api/542483477640249354?bg=transparent&idleMessage=Touching%20Grass" alt="ihyajb" /> </p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ihyajb&label=Profile%20views&color=0e75b6&style=flat" alt="ihyajb" /> </p>
 
